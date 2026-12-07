@@ -40,7 +40,7 @@ Most of my code starts with a cup of coffee and ends with a second one.
 
 **I speak**
 
-English · Hindi · Marathi · Gujarati · a little Punjabi · a little Bengali
+English · Hindi · Maithili · Gujarati · a little Punjabi · a little Bengali
 
 ## Featured work
 
